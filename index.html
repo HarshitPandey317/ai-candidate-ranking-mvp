@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Candidate Ranking MVP</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="panel setup-panel">
+        <div class="brand-row">
+          <div>
+            <p class="eyebrow">Hiring Intelligence MVP</p>
+            <h1>AI Candidate Ranking</h1>
+          </div>
+          <button id="loadSampleBtn" class="ghost-button" type="button">Load sample data</button>
+        </div>
+
+        <label class="field-block">
+          <span>Job description</span>
+          <textarea id="jobInput" rows="12" placeholder="Paste the role requirements, responsibilities, must-have skills, and preferred qualifications here."></textarea>
+        </label>
+
+        <div class="candidate-entry-grid">
+          <label class="field-block">
+            <span>Candidate profiles or resumes</span>
+            <textarea id="candidateInput" rows="12" placeholder="Paste one or more candidate resumes. Separate candidates with a line containing ---"></textarea>
+          </label>
+
+          <div class="upload-box">
+            <input id="fileInput" type="file" multiple accept=".txt,.md,.csv,.json" />
+            <div>
+              <strong>Upload text resumes</strong>
+              <p>Supports TXT, MD, CSV, and JSON exports. For PDF/DOCX, copy the resume text into the box for this no-setup MVP.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="control-row">
+          <label class="weight-control">
+            <span>Skill fit</span>
+            <input id="skillWeight" type="range" min="20" max="50" value="35" />
+          </label>
+          <label class="weight-control">
+            <span>Impact proof</span>
+            <input id="impactWeight" type="range" min="10" max="35" value="25" />
+          </label>
+          <label class="weight-control">
+            <span>Seniority</span>
+            <input id="seniorityWeight" type="range" min="10" max="30" value="20" />
+          </label>
+          <button id="rankBtn" class="primary-button" type="button">Rank candidates</button>
+        </div>
+      </section>
+
+      <section class="results-layout">
+        <aside class="panel insight-panel">
+          <h2>Role intelligence</h2>
+          <div id="roleInsights" class="empty-state">Add a job description to see extracted hiring criteria.</div>
+        </aside>
+
+        <section class="panel ranking-panel">
+          <div class="ranking-header">
+            <div>
+              <p class="eyebrow">Top shortlist</p>
+              <h2>Best 20 applicants</h2>
+            </div>
+            <button id="exportBtn" class="ghost-button" type="button" disabled>Export CSV</button>
+          </div>
+          <div id="results" class="empty-state">Ranked candidates will appear here.</div>
+        </section>
+      </section>
+    </main>
+
+    <template id="candidateCardTemplate">
+      <article class="candidate-card">
+        <div class="candidate-rank"></div>
+        <div class="candidate-main">
+          <div class="candidate-topline">
+            <div>
+              <h3></h3>
+              <p class="candidate-title"></p>
+            </div>
+            <div class="score-pill"></div>
+          </div>
+          <p class="brief"></p>
+          <div class="evidence-grid">
+            <div>
+              <h4>Strongest evidence</h4>
+              <ul class="evidence-list"></ul>
+            </div>
+            <div>
+              <h4>Gaps to validate</h4>
+              <ul class="gap-list"></ul>
+            </div>
+          </div>
+          <div class="score-breakdown"></div>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

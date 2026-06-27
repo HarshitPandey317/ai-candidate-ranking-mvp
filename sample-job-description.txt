@@ -1,0 +1,31 @@
+Senior AI Product Engineer
+
+About the role:
+We are hiring a Senior AI Product Engineer to build intelligent hiring tools that help recruiters move beyond keyword filters. The person will design and ship production features that parse resumes, understand job requirements, rank candidates, and explain why a candidate is relevant.
+
+Responsibilities:
+- Build production-ready backend services for AI-powered candidate matching.
+- Design APIs for resume parsing, profile enrichment, ranking, and recruiter workflows.
+- Work with product and design teams to turn ambiguous hiring problems into useful product features.
+- Improve ranking quality using semantic search, LLM reasoning, evaluation data, and recruiter feedback.
+- Own reliability, data privacy, and explainability for hiring intelligence features.
+- Mentor junior engineers and contribute to architectural decisions.
+
+Must-have qualifications:
+- 5+ years of software engineering experience.
+- Strong Python experience.
+- Experience with FastAPI, Django, Flask, or similar backend frameworks.
+- Strong SQL and PostgreSQL experience.
+- Experience building REST APIs and production backend systems.
+- Familiarity with LLMs, embeddings, semantic search, NLP, or machine learning systems.
+- Experience with Docker and AWS, Azure, or GCP.
+- Strong ownership, communication, and cross-functional collaboration.
+
+Nice-to-have qualifications:
+- Experience with vector databases such as pgvector, Pinecone, Qdrant, Weaviate, or Elasticsearch.
+- Experience with resume parsing, recruiting software, HR tech, ATS systems, or matching algorithms.
+- Kubernetes, Terraform, CI/CD, or platform engineering experience.
+- Experience building explainable or privacy-aware AI systems.
+
+Success in this role:
+The ideal candidate has built real backend systems, understands AI product tradeoffs, can reason about ranking quality, and can explain technical decisions clearly to both engineers and recruiters.

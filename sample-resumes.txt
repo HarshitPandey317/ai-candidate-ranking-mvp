@@ -1,0 +1,171 @@
+Aarav Sharma
+Senior Backend Engineer
+Email: aarav.sharma@example.com
+
+6+ years of software engineering experience building Python, FastAPI, PostgreSQL, Docker, and AWS services. Led the migration of a monolithic recruiting analytics platform into smaller backend services, improving deployment speed by 38%. Designed REST APIs that processed 3M candidate events per day.
+
+Achievements:
+- Reduced API latency by 42% by redesigning PostgreSQL indexes and caching high-volume endpoints.
+- Built an internal semantic search prototype using Python, embeddings, and pgvector to match candidate notes with job requirements.
+- Mentored two junior engineers and owned backend architecture for recruiter workflow features.
+- Partnered with product managers and designers to ship explainable ranking screens for hiring teams.
+
+Skills:
+Python, FastAPI, PostgreSQL, REST API, Docker, AWS, pgvector, semantic search, CI/CD, recruiting, ATS
+---
+Meera Iyer
+Data Analyst
+Email: meera.iyer@example.com
+
+4 years of experience in SQL, Tableau, Power BI, Excel, and customer analytics. Built dashboards for customer success teams and improved weekly reporting accuracy by 30%. Strong stakeholder communication and analytical thinking.
+
+Achievements:
+- Automated reporting workflows and saved analysts 12 hours per week.
+- Built cohort dashboards that improved retention visibility for leadership.
+- Worked with product teams to define metrics and data quality checks.
+
+Skills:
+SQL, Tableau, Power BI, Excel, analytics, customer success
+---
+Kabir Malhotra
+Backend Developer
+Email: kabir.malhotra@example.com
+
+5+ years of backend development experience with Django, Python, PostgreSQL, REST APIs, Docker, Linux, and AWS. Built internal workflow automation tools for a SaaS operations team and improved query performance by 55%.
+
+Achievements:
+- Built resume ingestion APIs that parsed structured profile data from text files and CSV exports.
+- Reduced operations manual review time by 18 hours per week through automation.
+- Owned backend services from design to monitoring and production support.
+- Collaborated with product managers to prioritize recruiter-facing workflow improvements.
+
+Skills:
+Python, Django, PostgreSQL, REST API, Docker, AWS, Linux, automation, SaaS
+---
+Nisha Rao
+Platform Engineer
+Email: nisha.rao@example.com
+
+7 years of experience with Kubernetes, Terraform, AWS, Docker, CI/CD, Python, and reliability engineering. Led infrastructure work for high-scale data platforms and reduced cloud cost by 28%.
+
+Achievements:
+- Improved deployment reliability from 94% to 99.5% through CI/CD pipeline redesign.
+- Built Python tooling for service monitoring and incident response.
+- Mentored engineers on production readiness and infrastructure design.
+
+Skills:
+Python, Kubernetes, Terraform, AWS, Docker, CI/CD, reliability engineering
+---
+Rohan Kapoor
+AI Engineer
+Email: rohan.kapoor@example.com
+
+4+ years of experience building NLP and machine learning prototypes with Python, embeddings, LLMs, semantic search, and vector databases. Most work has been research-heavy, but recently shipped a document classification service used by 40 internal users.
+
+Achievements:
+- Built an LLM-based resume summarizer that extracted skills, achievements, and seniority signals from unstructured text.
+- Improved semantic search relevance by 24% using embedding evaluation sets.
+- Created explainability notes for model outputs so business users could understand ranking decisions.
+
+Skills:
+Python, machine learning, NLP, LLM, embeddings, semantic search, vector database, Qdrant, FastAPI
+---
+Sara Thomas
+Product Manager
+Email: sara.thomas@example.com
+
+6 years of product management experience in HR tech and recruiting software. Led roadmap for candidate screening workflows, ATS integrations, recruiter notes, and interview feedback tools. Not a hands-on backend engineer.
+
+Achievements:
+- Launched a candidate shortlist feature used by 120 recruiters.
+- Increased recruiter weekly active usage by 31% through workflow improvements.
+- Defined fairness and explainability requirements for AI-assisted candidate review.
+
+Skills:
+Product management, recruiting, ATS, Greenhouse, Lever, user research, roadmap, analytics
+---
+Dev Patel
+Full Stack Engineer
+Email: dev.patel@example.com
+
+5 years of experience with JavaScript, React, Node, MongoDB, GraphQL, and AWS. Built candidate-facing application portals and recruiter dashboards. Has some Python scripting experience but limited production Python backend ownership.
+
+Achievements:
+- Built a recruiter dashboard that reduced candidate review time by 22%.
+- Created GraphQL APIs for interview scheduling and candidate status tracking.
+- Improved frontend performance by 35% and collaborated closely with designers.
+
+Skills:
+JavaScript, React, Node, GraphQL, MongoDB, AWS, recruiting, dashboard
+---
+Ishaan Verma
+Backend Engineer
+Email: ishaan.verma@example.com
+
+8 years of experience with Java, Spring, MySQL, microservices, Docker, and AWS. Strong production backend experience but limited direct AI, NLP, embeddings, or Python work.
+
+Achievements:
+- Scaled billing APIs to support 10M requests per day.
+- Reduced infrastructure incidents by 45% through service ownership and monitoring.
+- Led a team of four engineers and improved code review practices.
+
+Skills:
+Java, Spring, MySQL, Docker, AWS, microservices, REST API, leadership
+---
+Priya Menon
+Machine Learning Engineer
+Email: priya.menon@example.com
+
+6 years of experience building applied ML systems with Python, FastAPI, PostgreSQL, Docker, GCP, LLMs, NLP, embeddings, and semantic search. Built matching and recommendation models for a learning platform.
+
+Achievements:
+- Built a semantic matching service that improved course-to-learner recommendations by 33%.
+- Designed FastAPI inference services and PostgreSQL-backed evaluation dashboards.
+- Created bias monitoring reports and human review workflows for recommendation outputs.
+- Worked cross-functionally with product, design, and operations teams.
+
+Skills:
+Python, FastAPI, PostgreSQL, Docker, GCP, LLM, NLP, embeddings, semantic search, machine learning, bias monitoring
+---
+Arjun Singh
+Growth Marketer
+Email: arjun.singh@example.com
+
+5 years of experience in SEO, performance marketing, content strategy, analytics, and HubSpot. Excellent at campaign optimization but not a software engineer.
+
+Achievements:
+- Increased organic traffic by 62%.
+- Reduced paid acquisition cost by 18%.
+- Built campaign dashboards for leadership review.
+
+Skills:
+SEO, performance marketing, content strategy, HubSpot, analytics
+---
+Elena Garcia
+Senior Software Engineer
+Email: elena.garcia@example.com
+
+7 years of experience building privacy-aware SaaS backend systems with Python, Flask, PostgreSQL, REST APIs, Docker, AWS, and Elasticsearch. Built compliance workflows for fintech onboarding and document review.
+
+Achievements:
+- Designed explainable risk scoring APIs for onboarding reviewers.
+- Reduced manual document review time by 40% using rule-based and semantic search tools.
+- Owned data privacy controls, audit logs, and retention workflows.
+- Mentored three engineers and led backend design reviews.
+
+Skills:
+Python, Flask, PostgreSQL, REST API, Docker, AWS, Elasticsearch, semantic search, compliance, privacy
+---
+Vikram Joshi
+Junior Python Developer
+Email: vikram.joshi@example.com
+
+2 years of experience with Python, Flask, SQLite, REST APIs, and basic AWS deployments. Built small internal tools and scripts. Motivated and fast-learning but below the seniority requirement.
+
+Achievements:
+- Automated CSV cleanup workflows for operations teams.
+- Built a small Flask API for internal task tracking.
+- Completed online courses in NLP and LLM application development.
+
+Skills:
+Python, Flask, REST API, AWS, SQL, NLP
